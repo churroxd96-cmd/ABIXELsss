@@ -1,0 +1,223 @@
+/* =================================
+   DISEÑO GENERAL DE ABIXEL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef3fa;
+    color: #26364a;
+}
+
+
+/* =================================
+   ENCABEZADO
+================================= */
+
+header {
+    background: linear-gradient(135deg, #071b49, #087bc1);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 48px;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+
+/* =================================
+   CONTENEDOR PRINCIPAL
+================================= */
+
+.contenedor {
+    width: 90%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+
+/* =================================
+   VENTANA DEL CHAT
+================================= */
+
+.chat {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+    margin-bottom: 25px;
+}
+
+.chat h2 {
+    color: #087bc1;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+/* =================================
+   MENSAJES
+================================= */
+
+#mensajes {
+    height: 320px;
+    overflow-y: auto;
+    border: 1px solid #d6e0ec;
+    border-radius: 10px;
+    padding: 15px;
+    background: #f7faff;
+    margin-bottom: 15px;
+}
+
+.mensaje {
+    padding: 12px 16px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    max-width: 85%;
+    line-height: 1.5;
+    white-space: pre-wrap;
+}
+
+.bot {
+    background: #dceeff;
+    color: #123d70;
+    margin-right: auto;
+}
+
+.usuario {
+    background: #087bc1;
+    color: white;
+    margin-left: auto;
+}
+
+
+/* =================================
+   CAJA DE ESCRITURA
+================================= */
+
+.entrada {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.entrada input {
+    flex: 1;
+    min-width: 160px;
+    padding: 14px;
+    border: 1px solid #b8cce0;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.entrada input:focus {
+    border-color: #087bc1;
+}
+
+
+/* =================================
+   BOTONES
+================================= */
+
+button {
+    background: #087bc1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 13px 18px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #064d8a;
+}
+
+
+/* =================================
+   SERVICIOS
+================================= */
+
+.servicios {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+}
+
+.servicios h2 {
+    color: #087bc1;
+    margin-bottom: 18px;
+}
+
+.servicios ul {
+    list-style: none;
+}
+
+.servicios li {
+    padding: 12px;
+    border-bottom: 1px solid #e2eaf3;
+    font-size: 16px;
+}
+
+
+/* =================================
+   PIE DE PAGINA
+================================= */
+
+footer {
+    background: #071b49;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+
+/* =================================
+   ADAPTACION A CELULARES
+================================= */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 35px;
+    }
+
+    .contenedor {
+        width: 94%;
+    }
+
+    .chat {
+        padding: 15px;
+    }
+
+    #mensajes {
+        height: 280px;
+    }
+
+    .entrada {
+        flex-direction: column;
+    }
+
+    .entrada input,
+    .entrada button {
+        width: 100%;
+    }
+
+}
